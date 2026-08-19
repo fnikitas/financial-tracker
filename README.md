@@ -243,8 +243,7 @@ python -m compileall .
 
 Тесты охватывают парсер, сборку Telegram-слоя, финансовые расчёты, CRUD репозитория,
 изоляцию двух пользователей, сохранение SQLite, CSV, анализатор гипотезы и маршруты
-API. Подробная связь требований с кодом и тестами зафиксирована в
-[матрице трассируемости](docs/traceability.md).
+API.
 
 ## Проверка продуктовой гипотезы
 
@@ -295,12 +294,6 @@ python scripts/analyze_hypothesis.py research/usability_test_template.csv
 
 ## Документация
 
-- [требования](docs/requirements.md);
 - [архитектура](docs/architecture.md);
-- [процесс разработки](docs/development_process.md);
-- [трекер задач](docs/project_tracker.md);
-- [личный вклад](docs/contribution.md);
 - [методика проверки гипотезы](docs/hypothesis.md);
-- [результаты проверки гипотезы](docs/hypothesis_results.md);
-- [матрица трассируемости](docs/traceability.md);
 - [план защиты](docs/defense.md).

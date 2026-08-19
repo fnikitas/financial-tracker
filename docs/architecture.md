@@ -180,6 +180,3 @@ Telegram-токена. Бот запускается отдельно коман
 - `tests/test_repository.py` — CRUD, сохранение и владение;
 - `tests/test_export.py` — CSV и изоляция;
 - `tests/test_api.py` — HTTP-контракт, страница, health check и отчёты.
-
-Полное соответствие требований, реализации и тестов приведено в
-`docs/traceability.md`.

@@ -18,3 +18,11 @@ data/*.db
 
 # Каталог сохраняется в репозитории, локальные базы — нет.
 !data/.gitkeep
+
+# Подробные локальные материалы для подготовки и отчётности.
+docs/requirements.md
+docs/development_process.md
+docs/project_tracker.md
+docs/contribution.md
+docs/hypothesis_results.md
+docs/traceability.md
